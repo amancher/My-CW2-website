@@ -1,4 +1,4 @@
-/* * {
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -44,6 +44,9 @@ nav ul li a:hover {
     border-bottom: 2px solid #C5F45B;
     padding: 5px 0;
 }
+.nav_media {
+    visibility: hidden;
+}
 
 .btn {
     display: inline-block;
@@ -62,4 +65,4 @@ nav ul li a:hover {
     text-align: center;
     padding: 1.5rem;
     width: 100%;
-} */
+}

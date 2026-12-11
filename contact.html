@@ -1,12 +1,94 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact us</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <title>Contact me</title>
 </head>
+
 <body>
-    <header>
+    <header class="header">
+        <section class="logo"><a href="index.html">
+                <h1>A<span>C</span></h1>
+            </a>
+        </section>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a class="nav_media" href=""><i class="fa-solid fa-bars"></i></a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+
+        <!-- Contact form -->
+        <section class="giftaid_form">
+            <h1>GET IN TOUCH</h1>
+            <h2>Have a project in mind?</h2>
+            <section class="form_header">
+                <h3>Let's make it happen</h3>
+                <p>Whether it's a digital experience or a photography project, I'd love to hear from you.</p>
+            </section>
+
+            <form action="">
+                <section class="form">
+                    <label for="full_name" class="required">Full Name</label>
+                    <input type="text" placeholder="Full Name" id="full_name" class="input_field" required>
+                    <label for="email" class="required">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email Address" class="input_field">
+                    <label for="phone">Phone</label>
+                    <input type="phone" placeholder="Phone Number" id="phone" class="input_field" maxlength="15">
+
+                    <label for="project_type" class="">What service are you looking for?</label>
+                    <select name="project_type" id="project_type" class="input_select">
+                        <option value="">Select Service</option>
+                        <option value="Mr">Website Development</option>
+                        <option value="Mrs">Social media Graphics</option>
+                        <option value="Miss">Photography</option>
+                        <option value="Ms">Graphics Design</option>
+                        <option value="Dr">Logo and Branding</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <label for="message">Message:</label>
+                    <textarea name="message" id="message" placeholder="Write us your idea, goal and what you need..."
+                        required></textarea>
+
+                    <label for="">
+                        <input type="checkbox" name="email_consent"> Yes, I agree to receive news, updates, and
+                        occasional emails about new projects, services and design work.
+                    </label><br></br>
+
+                    <label for="">
+                        <input type="checkbox" name="agreement" value="Yes"> Yes, I agree to the Privacy Policy and
+                        consent to my information being used to respond to my enquiry.
+                    </label></br>
+                </section>
+
+                <a class="btn" href=""><i class="fa-regular fa-paper-plane"></i>Send message</a>
+        </section>
+        </form>
+        <section class="social-link">
+            <a href="https://github.com/"><i class="fa-brands fa-github"></i></a>
+
+            <a href="https://www.linkedin.com"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.instagram.com"><i class="fa-brands fa-instagram"></i></a>
+        </section>
+
+    </main>
+
+    <!-- Footer section -->
+    <footer class="footer">
+        <section class="logo"><a href="index.html">
+                <h1>A<span>C</span></h1>
+            </a>
+        </section>
         <nav>
             <ul>
                 <li><a href="index.html">Home</a></li>
@@ -14,13 +96,9 @@
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
-    </header>
-    <main>
-        <h1>Contact</h1>
-    </main>
-    <footer>
         <p>&copy; 2026 My Cw2 All rights reserved.</p>
     </footer>
-    
+
 </body>
+
 </html>
