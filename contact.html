@@ -5,32 +5,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
+        <link rel="icon" type="image/png" href="images/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
-    <title>Contact me</title>
+    <title>Amanuel's Projects</title>
 </head>
 
 <body>
     <header class="header">
-        <section class="logo"><a href="index.html">
-                <h1>A<span>C</span></h1>
-            </a>
+        <section class="logo"><a href="index.html">A<span>C.</span><br>
+        <section class="logo_role">Web developer and photographer</section></a>
         </section>
         <nav>
-            <ul>
+             <input type="checkbox"id="nav-toggle" class="nav-toggle">
+        <label for="nav-toggle" class="hamburger"><i class="fa-solid fa-bars"></i></label>
+            <ul class="nav_list">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="projects.html">Projects</a></li>
                 <li><a href="contact.html">Contact</a></li>
-                <li><a class="nav_media" href=""><i class="fa-solid fa-bars"></i></a></li>
             </ul>
         </nav>
     </header>
     <main>
 
         <!-- Contact form -->
-        <section class="giftaid_form">
-            <h1>GET IN TOUCH</h1>
+        <section class="contact_form">
+            <h1>GET IN <span>TOUCH</span></h1>
             <h2>Have a project in mind?</h2>
             <section class="form_header">
                 <h3>Let's make it happen</h3>
@@ -44,59 +45,49 @@
                     <label for="email" class="required">Email Address</label>
                     <input type="email" id="email" placeholder="Enter your email Address" class="input_field">
                     <label for="phone">Phone</label>
-                    <input type="phone" placeholder="Phone Number" id="phone" class="input_field" maxlength="15">
+                    <input type="tel" placeholder="Phone Number" id="phone" class="input_field" maxlength="15">
 
                     <label for="project_type" class="">What service are you looking for?</label>
                     <select name="project_type" id="project_type" class="input_select">
                         <option value="">Select Service</option>
-                        <option value="Mr">Website Development</option>
-                        <option value="Mrs">Social media Graphics</option>
-                        <option value="Miss">Photography</option>
-                        <option value="Ms">Graphics Design</option>
-                        <option value="Dr">Logo and Branding</option>
+                        <option value="website_development">Website Development</option>
+                        <option value="social_media">Social media Graphics</option>
+                        <option value="photography">Photography</option>
+                        <option value="graphics_design">Graphics Design</option>
+                        <option value="logo_branding">Logo and Branding</option>
                         <option value="Other">Other</option>
                     </select>
                     <label for="message">Message:</label>
-                    <textarea name="message" id="message" placeholder="Write us your idea, goal and what you need..."
+                    <textarea name="message" id="message" placeholder="Write us your idea, goal and what you need..." maxlength="1200"
                         required></textarea>
+                        <p id="charCount" aria-live="polite">0 / 1200 characters</p>
 
                     <label for="">
                         <input type="checkbox" name="email_consent"> Yes, I agree to receive news, updates, and
                         occasional emails about new projects, services and design work.
-                    </label><br></br>
+                    </label>
 
                     <label for="">
                         <input type="checkbox" name="agreement" value="Yes"> Yes, I agree to the Privacy Policy and
                         consent to my information being used to respond to my enquiry.
-                    </label></br>
+                    </label>
                 </section>
 
-                <a class="btn" href=""><i class="fa-regular fa-paper-plane"></i>Send message</a>
+                <button type="submit" class="btn" href=""><i class="fa-regular fa-paper-plane"></i>Send message</button>
         </section>
         </form>
-        <section class="social-link">
-            <a href="https://github.com/"><i class="fa-brands fa-github"></i></a>
-
-            <a href="https://www.linkedin.com"><i class="fa-brands fa-linkedin"></i></a>
-            <a href="https://www.instagram.com"><i class="fa-brands fa-instagram"></i></a>
-        </section>
-
     </main>
 
     <!-- Footer section -->
     <footer class="footer">
-        <section class="logo"><a href="index.html">
-                <h1>A<span>C</span></h1>
-            </a>
-        </section>
         <nav>
-            <ul>
+            <ul class="nav_list">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="projects.html">Projects</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
-        <p>&copy; 2026 My Cw2 All rights reserved.</p>
+        <p>&copy; 2026 AC. Web developer and Photographer. All rights reserved.</p>
     </footer>
 
 </body>

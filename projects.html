@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
+        <link rel="icon" type="image/png" href="images/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
@@ -13,16 +14,16 @@
 
 <body>
     <header class="header">
-        <section class="logo"><a href="index.html">
-                <h1>A<span>C</span></h1>
-            </a>
+        <section class="logo"><a href="index.html">A<span>C.</span><br>
+        <section class="logo_role">Web developer and photographer</section></a>
         </section>
         <nav>
-            <ul>
+             <input type="checkbox"id="nav-toggle" class="nav-toggle">
+        <label for="nav-toggle" class="hamburger"><i class="fa-solid fa-bars"></i></label>
+            <ul class="nav_list">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="projects.html">Projects</a></li>
                 <li><a href="contact.html">Contact</a></li>
-                <li><a class="nav_media" href=""><i class="fa-solid fa-bars"></i></a></li>
             </ul>
         </nav>
     </header>
@@ -30,8 +31,8 @@
 
         <!-- My Projects -->
         <section class="myProjects">
-            <h1>My Projects</h1>
-            <section class="project1">
+            <h1>My <span>Projects</span></h1>
+            <section class="project">
                 <Section class="project_image">
                     <img src="images/project-1.jpg"
                         alt="Project 1: Fully Functional Charity Website Built with HTML & CSS">
@@ -46,7 +47,7 @@
                         involved, support its cause and make a positive difference.</p>
                     <section class="platform">
                         <h3>Platform: <span><em> HTML, CSS</em></span></h3>
-                        <a class="btn" href=""><i class="fa-solid fa-arrow-up-right-from-square"></i>Visit Website</a>
+                        <a class="btn" href="https://doc.gold.ac.uk/~acher008/GivingNewCross/aboutUs.html" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i>Visit Website</a>
                     </section>
                 </section>
             </Section>
@@ -64,12 +65,12 @@
                         clean, user-friendly interface.</p>
                     <section class="platform">
                         <h3>Platform: <span><em> HTML, CSS</em></span></h3>
-                        <a class="btn" href=""><i class="fa-solid fa-arrow-up-right-from-square"></i>Visit Website</a>
+                        <a class="btn" href="http://amanprodev.infinityfree.me/?i=1" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i>Visit Website</a>
                     </section>
                 </section>
             </section>
 
-            <section class="project3">
+            <section class="project">
                 <Section class="project_image">
                     <img src="images/project-3.jpg"
                         alt="Project 3 - Homepage Design for a Wedding & Event Decoration Company (Wix Website).">
@@ -83,12 +84,12 @@
                         event requirements.</p>
                     <section class="platform">
                         <h3>Platform: <span><em>Wix</em></span></h3>
-                        <a class="btn" href=""><i class="fa-solid fa-arrow-up-right-from-square"></i>Visit Website</a>
+                        <a class="btn" href="https://amanprodev.wixsite.com/yet-wedding-decor" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i>Visit Website</a>
                     </section>
                 </section>
             </section>
 
-            <section class="project4">
+            <section class="project2">
                 <Section class="project_image">
                     <img src="images/project-4.jpg"
                         alt="Project 4 - HotbeanWeb: Web Development & Trainee Recruitment Website (HTML & Tailwind CSS)">
@@ -104,13 +105,13 @@
                         navigate and provides visitors with a smooth, user-friendly browsing experience</p>
                     <section class="platform">
                         <h3>Platform: <span><em> HTML, Tailwind CSS</em></span></h3>
-                        <a class="btn" href=""><i class="fa-solid fa-arrow-up-right-from-square"></i>Visit Website</a>
+                        <a class="btn" href="https://amancher.github.io/web-tailwindcss/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i>Visit Website</a>
                     </section>
                 </section>
             </section>
 
 
-            <section class="project5">
+            <section class="project">
                 <Section class="project_image">
                     <img src="images/project-5.png"
                         alt="Project 5 – Photography Portfolio: Weddings, Events & Portrait Photography">
@@ -125,8 +126,7 @@
                         photography experience and creative approach across different events and settings.</p>
                     <section class="platform">
                         <h3>Platform: <span><em> Instagram</em></span></h3>
-                        <a class="btn" href=""><i class="fa-solid fa-arrow-up-right-from-square"></i>Visist my Instagram
-                            Portfolio</a>
+                        <a class="btn" href="https://www.instagram.com/amanpictografix/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i>Visist my Instagram Page</a>
                     </section>
                 </section>
             </section>
@@ -140,18 +140,14 @@
 
     <!-- Footer section -->
     <footer class="footer">
-        <section class="logo"><a href="index.html">
-                <h1>A<span>C</span></h1>
-            </a>
-        </section>
         <nav>
-            <ul>
+            <ul class="nav_list">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="projects.html">Projects</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
-        <p>&copy; 2026 My Cw2 All rights reserved.</p>
+        <p>&copy; 2026 AC. Web developer and Photographer. All rights reserved.</p>
     </footer>
 
 </body>

@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
@@ -13,46 +14,56 @@
 
 <body>
     <header class="header">
-        <section class="logo"><a href="index.html">
-                <h1>A<span>C</span></h1>
+        <section class="logo"><a href="index.html">A<span>C.</span><br>
+                <section class="logo_role">Web developer and Photographer</section>
             </a>
         </section>
         <nav>
-            <ul>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="hamburger"><i class="fa-solid fa-bars"></i></label>
+            <ul class="nav_list">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="projects.html">Projects</a></li>
                 <li><a href="contact.html">Contact</a></li>
-                <li><a class="nav_media" href=""><i class="fa-solid fa-bars"></i></a></li>
             </ul>
         </nav>
     </header>
     <main>
-        <!-- section.hero-container>.hero-image>img+.hero-content>h3+h1+h2+p+button -->
-        <section class="hero-container">
-            <section class="hero-image">
-                <img src="images/hero_image.jpg" alt="Hero Image">
-            </section>
-            <section class="hero-content">
-                <h3>Welcome to My Portfolio</h3>
+
+        <section class="hero_container">
+            <section class="hero_text">
+                <h3>Welcome to My Portfolio,</h3>
                 <h1>Hi, I'm Amanuel</h1>
                 <h2>Web developer and photographer</h2>
                 <p>I build digital experiences and capture moments through my lens. I'm a computer science student with
                     a passion for web development, creative problem solving and visual storytelling. I enjoy turning
                     ideas into functional, beautiful experiences. Explore my projects and get in touch for
                     collaborations.</p>
-                <section class="social-link">
-                    <a href="https://github.com/"><i class="fa-brands fa-github"></i></a>
-
-                    <a href="https://www.linkedin.com"><i class="fa-brands fa-linkedin"></i></a>
-                    <a href="https://www.instagram.com"><i class="fa-brands fa-instagram"></i></a>
+                <section class="social_link">
+                    <a href="https://github.com/amancher/" target="_blank" rel="noopener noreferrer"><i
+                            class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/amanuel-cheru-grafix/" target="_blank"
+                        rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://www.instagram.com/amanpictografix/" target="_blank" rel="noopener noreferrer"><i
+                            class="fa-brands fa-instagram"></i></a>
                 </section>
-                <button class="btn">View Projects</button>
-                <button class="btn">Contact Me</button>
+                <a href="projects.html" class="btn">View My Projects</a>
+                <a href="contact.html" class="btn">Contact Me</a>
+
+
+                <!-- <button class="btn" type="submit">Contact Me</button> -->
+            </section>
+            <section class="hero_image">
+                <section class="img_box">
+                    <section class="img_item">
+                        <img src="images/hero_image.png" alt="Hero Image">
+                    </section>
+                </section>
             </section>
         </section>
 
         <!-- Skill logo carousel section  -->
-        <section class="scroll-logo">
+        <section class="scroll_logo">
             <ul>
                 <li class="block"><i class="fa-brands fa-html5"></i></li>
                 <li class="block"><i class="fa-brands fa-css3"></i></li>
@@ -68,40 +79,47 @@
         </section>
 
         <!-- My skill section -->
+
         <Section class="my_skills">
-            <h2>My Skills</h2>
+            <h1>My <span>Skills</span></h1>
             <section class="skill-container">
-                <section class="skill-content">
-                    <article class="skill-item">
-                        <i class="fa-brands fa-html5"></i>
-                        <h3>HTML</h3>
-                        <p>Proficient in creating semantic HTML websites.</p>
-                    </article>
-                    <article class="skill-item">
-                        <i class="fa-brands fa-css3"></i>
-                        <h3>CSS</h3>
-                        <p>Skilled in creating clean and well structured website layouts with attention to detail such
-                            as visually consistent and responsive design for all devices.</p>
-                    </article>
-                    <article class="skill-item">
-                        <i class="fa-solid fa-camera"></i>
-                        <h3>Photography</h3>
-                        <p>Skilled in photography, professional photo editing, and color grading to create visually
-                            appealing, high-quality images</p>
-                    </article>
-                    <article class="skill-item">
-                        <i class="fa-brands fa-js"></i>
-                        <h3>JavaScript</h3>
-                        <p>Familiar with adding interactive elements and dynamic features to improve website
-                            functionality and usability.</p>
-                    </article>
-                </section>
+
+                <article class="skill-item">
+                    <i class="fa-brands fa-html5"></i>
+                    <h3>HTML</h3>
+                    <p>Proficient in creating semantic HTML websites.</p>
+                </article>
+                <article class="skill-item">
+                    <i class="fa-brands fa-css3"></i>
+                    <h3>CSS</h3>
+                    <p>Skilled in creating clean and well structured website layouts with attention to detail such
+                        as visually consistent and responsive design for all devices.</p>
+                </article>
+                <article class="skill-item">
+                    <i class="fa-solid fa-camera"></i>
+                    <h3>Photography</h3>
+                    <p>Skilled in photography, professional photo editing, and color grading to create visually
+                        appealing, high-quality images</p>
+                </article>
+                <article class="skill-item">
+                    <i class="fa-brands fa-js"></i>
+                    <h3>JavaScript</h3>
+                    <p>Familiar with adding interactive elements and dynamic features to improve website
+                        functionality and usability.</p>
+                </article>
+                <article class="skill-item">
+                    <i class="fa-solid fa-pen-ruler"></i>
+                    <h3>UI/UX Design</h3>
+                    <p>Familiar with designing user-friendly interfaces,
+                        creating wireframes, and improving user experiences
+                        through clean and intuitive designs.</p>
+                </article>
             </section>
         </Section>
 
         <!-- About me section -->
         <section class="about_me">
-            <h2>About Me</h2>
+            <h1>About <span> Me</span></h1>
             <p>I'm a first-year Computer Science student, web developer and freelance photographer with a passion for
                 technology and creativity. I have experience in photography and website development using HTML, CSS,
                 JavaScript and Tailwind CSS. I also work with website-building platforms such as Wix and WordPress.</p>
@@ -113,18 +131,14 @@
 
     <!-- Footer section -->
     <footer class="footer">
-        <section class="logo"><a href="index.html">
-                <h1>A<span>C</span></h1>
-            </a>
-        </section>
         <nav>
-            <ul>
+            <ul class="nav_list">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="projects.html">Projects</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
-        <p>&copy; 2026 My Cw2 All rights reserved.</p>
+        <p>&copy; 2026 AC. Web developer and Photographer. All rights reserved.</p>
     </footer>
 
 </body>
