@@ -810,6 +810,15 @@ form label.required::after {
     width: fit-content;
     margin: 25px 12px 0 auto;
 }
+.contact_form button:focus-visible,
+.contact_form input:focus-visible,
+.contact_form select:focus-visible,
+.contact_form textarea:focus-visible {
+    outline: 2px solid #C5F45B;
+    outline-offset: 3px;
+}
+
+/* Popup confirmation */
 .popup {
     display: none;
     position: fixed;
@@ -853,9 +862,6 @@ form label.required::after {
     color: #30243F;
     background-color: #E8ECE8;
 }
-
-
-
 
 
 /* footer section */
