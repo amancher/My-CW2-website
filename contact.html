@@ -10,6 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
     <title>Amanuel's Projects</title>
+    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -38,14 +39,14 @@
                 <p>Whether it's a digital experience or a photography project, I'd love to hear from you.</p>
             </section>
 
-            <form action="">
+            <form action="" id="contactForm">
                 <section class="form">
                     <label for="full_name" class="required">Full Name</label>
                     <input type="text" placeholder="Full Name" id="full_name" class="input_field" required>
                     <label for="email" class="required">Email Address</label>
                     <input type="email" id="email" placeholder="Enter your email Address" class="input_field">
                     <label for="phone">Phone</label>
-                    <input type="tel" placeholder="Phone Number" id="phone" class="input_field" maxlength="15">
+                    <input type="tel" placeholder="Phone + 44 70 0000 0000" id="phone" class="input_field" maxlength="15" pattern="[0-9+ ]{7,15}">
 
                     <label for="project_type" class="">What service are you looking for?</label>
                     <select name="project_type" id="project_type" class="input_select">
@@ -76,6 +77,20 @@
                 <button type="submit" class="btn" href=""><i class="fa-regular fa-paper-plane"></i>Send message</button>
         </section>
         </form>
+
+
+<!-- For the popup confirmation feature -->
+<section class="popup" id="successPopup" role="dialog" aria-modal="true" area-labelledby="popupTitle" aria-hidden="true">
+    <section class="popup_content">
+        <i class="fa-solid fa-circle-check"></i>
+        <h2 id="popupTitle">Message Submitted!</h2>
+        <p>Thank you for getting in touch.
+            I'll get back to you soon.</p>
+            <button class="btn" type="button" id="closePopup">
+                Close
+            </button>
+    </section>
+</section>
     </main>
 
     <!-- Footer section -->
